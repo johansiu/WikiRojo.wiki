@@ -12,6 +12,8 @@ texto 2
 1. texto 5
 1. texto 6
 
+> chino se la come
+
 ![imagen1](http://i65.tinypic.com/svna5w.gif)
 
 [subir fotos](http://es.tinypic.com/?t=postupload)
