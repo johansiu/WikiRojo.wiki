@@ -7,4 +7,7 @@
 texto 2
 ### I Semestre 2019
 ***
-`texto 3 `
+1. texto 3
+1. texto 4
+1. texto 5
+1. texto 6
