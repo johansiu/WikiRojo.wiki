@@ -14,4 +14,4 @@ texto 2
 
 ![imagen1](http://i65.tinypic.com/svna5w.gif)
 
-![imagen2](https://drive.google.com/file/d/1wzLtFHKmuz35jT9pLw7GwWyGb9FZ5sno/view?usp=sharing)
+[subir fotos](http://es.tinypic.com/?t=postupload)
