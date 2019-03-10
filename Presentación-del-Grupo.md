@@ -1,10 +1,13 @@
 
 ![logo tec](http://i68.tinypic.com/2rh22z4.png)
 
+
 ## Protocolos de Enrutamiento OSPF y EIGRP
 **Redes de Computadoras GR 50**
 
+
 **I Semestre 2019**
+
 
 **Estudiantes:**
 
