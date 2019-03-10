@@ -14,7 +14,7 @@ texto 2
 
 > chino se la come
 > > chino se la come x2
-> > > chino se la come x2
+> > > chino se la come x3
 
 
 ![imagen1](http://i65.tinypic.com/svna5w.gif)
