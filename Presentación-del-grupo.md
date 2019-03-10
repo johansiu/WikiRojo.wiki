@@ -13,6 +13,7 @@ texto 2
 1. texto 6
 
 > chino se la come
+> > chino se la come x2
 
 ![imagen1](http://i65.tinypic.com/svna5w.gif)
 
