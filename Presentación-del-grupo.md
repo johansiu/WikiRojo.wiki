@@ -13,3 +13,5 @@ texto 2
 1. texto 6
 
 ![imagen1](http://i65.tinypic.com/svna5w.gif)
+
+![imagen2](https://drive.google.com/file/d/1wzLtFHKmuz35jT9pLw7GwWyGb9FZ5sno/view?usp=sharing)
