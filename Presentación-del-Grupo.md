@@ -1,6 +1,5 @@
 
-![logo tec](http://i68.tinypic.com/2rh22z4.png)
-
+![logo tec](http://i64.tinypic.com/2jcbgyb.png)
 
 ## Protocolos de Enrutamiento OSPF y EIGRP
 **Redes de Computadoras GR 50**
