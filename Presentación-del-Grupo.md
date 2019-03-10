@@ -4,9 +4,7 @@
 ## Protocolos de Enrutamiento OSPF y EIGRP
 **Redes de Computadoras GR 50**
 
-
 **I Semestre 2019**
-
 
 **Estudiantes:**
 
@@ -14,9 +12,11 @@ Kevin Solano Araya
 
 Johann Sequeira Siu
 
+**Profesor:**
+
+Rogelio Gonzales Quirós 
 
 ***
-
 
 En esta Wiki se abarcarán los protocolos de enrutamiento OSPF y EIGRP, para esto se ha preparado una serie de contenidos los cuales se describen a continuación: 
 
