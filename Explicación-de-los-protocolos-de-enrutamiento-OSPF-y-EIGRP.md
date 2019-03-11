@@ -1,4 +1,4 @@
-# El grupo esta conformado por Kevin Solano Araya y Johann Sequeira Siu
+## El grupo esta conformado por Kevin Solano Araya y Johann Sequeira Siu
 ***
 **texto 1**
 ***
