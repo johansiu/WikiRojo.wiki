@@ -1,5 +1,5 @@
 ## OSPF (Open Shortest Path First):
-***
+
 **texto 1**
 ***
 ## Instituto Tecnologico de Costa Rica
