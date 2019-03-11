@@ -2,7 +2,7 @@
 
 Es un protocolo de enrutamiento creado en 1988 como sucesor del protocolo RIP, debido a que este no trabajaba de manera correcta en sistemas grandes, por este motivo el OSPF (abrir primero la trayectoria más corta) se convirtió en el protocolo estandar en 1990. 
 
-El OSPF funciona mediante una  abstracción  del  conjunto  de  redes,  enrutadores  y líneas  en  un  grafo  dirigido  en  el  que  a  cada  arco  se  le  asigna  un  costo  (distancia, retardo, etc.). De manera que se calcula la trayectoria más corta con base a los pesos de los arcos.
+El OSPF funciona mediante una  abstracción  del  conjunto  de  redes,  enrutadores  y líneas  en  un  grafo  dirigido  en  el  que  a  cada  arco  se  le  asigna  un  costo  (distancia, retardo, etc.) el cual es configurado por el operador de la red y es una indicación del gasto necesario para enviar un paquete a través de una determinada interfaz o enlace, de manera que se calcula la trayectoria más corta con base a los pesos de los arcos.
 ***
 
 
