@@ -1,5 +1,5 @@
 ## OSPF (Open Shortest Path First):
-Es un protocolo de enrutamiento creado en 1988 como sucesor del protocolo RIP, debido a que este no trabajaba de manera correcta en sistemas grandes, de manera que el OSPF (abrir primero la trayectoria más corta) se convirtió en estandar en 1990
+1. * 1. Es un protocolo de enrutamiento creado en 1988 como sucesor del protocolo RIP, debido a que este no trabajaba de manera correcta en sistemas grandes, por este motivo el OSPF (abrir primero la trayectoria más corta) se convirtió en el protocolo estandar en 1990.
 **texto 1**
 ***
 ## Instituto Tecnologico de Costa Rica
