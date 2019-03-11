@@ -1,6 +1,7 @@
 ## OSPF (Open Shortest Path First):
 
 Es un protocolo de enrutamiento creado en 1988 como sucesor del protocolo RIP, debido a que este no trabajaba de manera correcta en sistemas grandes, por este motivo el OSPF (abrir primero la trayectoria más corta) se convirtió en el protocolo estandar en 1990.
+El OSPF funciona mediante una  abstracción  del  conjunto  de  redes,  enrutadores  y líneas  en  un  grafo  dirigido  en  el  que  a  cada  arco  se  le  asigna  un  costo  (distancia, retardo, etc.). Entonces se calcula la trayectoria más corta con base en los pesos de los arcos.
 
 **texto 1**
 ***
