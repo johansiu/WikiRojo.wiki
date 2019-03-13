@@ -5,3 +5,5 @@
 [2. Explicacion de OSPF y EIGRP](https://github.com/johansiu/WikiRojo/wiki/Explicaci%C3%B3n-de-los-protocolos-de-enrutamiento-OSPF-y-EIGRP)
 
 [3. Fortalezas de los Algoritmos](https://github.com/johansiu/WikiRojo/wiki/Fortalezas-de-los-algoritmos)
+
+[4. Ejemplos de implementación](https://github.com/johansiu/WikiRojo/wiki/Ejemplos-de-implementaci%C3%B3n)
