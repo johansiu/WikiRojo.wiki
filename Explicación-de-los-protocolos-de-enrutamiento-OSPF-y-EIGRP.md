@@ -10,21 +10,26 @@ Goitia, M. J. (2004). Protocolos de enrutamiento para la capa de red en arquitec
 ***
 ## EIGRP (Open Shortest Path First):
 
-**texto 1**
-***
-## Instituto Tecnologico de Costa Rica
-***
-texto 2
-### I Semestre 2019
-***
-1. texto 3
-1. texto 4
-1. texto 5
-1. texto 6
+El EIGRP es una versión mejorada de IGRP. La tecnología de vector de igual distancia que se usa en IGRP también se emplea en EIGRP. Además, la información de la distancia subyacente no presenta cambios. Las propiedades de convergencia y la eficacia de operación de este protocolo han mejorado significativamente. Esto permite una arquitectura mejorada y, a la vez, retiene la inversión existente en IGRP.
 
-> chino se la come
-> > chino se la come x2
-> > > chino se la come x3
+Desarrollado en 1985 para solucionar el conteo de saltos limitado de RIPv1. Asimismo es un protocolo de enrutamiento de vector de distancia. 
+
+¿Como funciona EIGRP? 
+
+EIGRP tiene cuatro componentes básicos:
+
+* Recuperación/Detección de vecino
+* Protocolo de transporte confiable
+* Máquina de estados finitos DUAL
+* Módulos dependientes del protocolo
+
+La detección o recuperación de vecinos es el proceso que utilizan los routers para aprender dinámicamente de otros routers conectados directamente a sus redes. Los routers también deben detectar cuando sus vecinos se vuelven inalcanzables o dejan de funcionar. Este proceso se logra con carga general baja al enviar pequeños paquetes de saludo. Mientras se reciben paquetes de saludo, un router puede determinar que un vecino está activo y en funcionamiento. Una vez que esto se determina, los routers de la vecindad pueden intercambiar información del ruteo.
+
+Las entregas ordenadas de paquete EIGRP a todos los vecinos. Soporta la transmisión de multicast o los paquetes de unidifusión entremezclados. Algunos paquetes EIGRP deben transmitirse de manera confiable, mientras que para otros esto no es necesario. Para mayor eficacia, la confiabilidad sólo se brinda cuando es necesaria. Otros tipos de paquetes, como las actualizaciones, requieren reconocimiento y eso se indica en el paquete. 
+
+La máquina de estados finitos DUAL contiene el proceso de decisión de todos los cálculos de rutas. Rastrea todas las rutas anunciadas por todos los vecinos. La información de distancia, conocida como métrica, se usa mediante DUAL para seleccionar trayectos eficientes sin loops. DUAL selecciona las rutas que se insertarán en una tabla de ruteo, según los sucesores factibles. Cuando ocurre un cambio de topología, DUAL prueba sucesores factibles. Si hay sucesores factibles, utilizará los que encuentre para evitar cualquier recálculo innecesario. 
+
+Los módulos dependientes de protocolo son responsables de la capa de red, los requisitos del protocolo específico. Por ejemplo, el módulo IP-EIGRP es responsable del envío y de la recepción de paquetes EIGRP que son encapsulados en IP. El IP-EIGRP es responsable de analizar los paquetes EIGRP y la información DUALES de la nueva información recibida. IP-EIGRP solicita a DUAL efectuar decisiones de ruteo, cuyos resultados se almacenan en la tabla de IP Routing. IPEIGRP es responsable de redistribuir las rutas aprendidas en otros protocolos de IP Routing.
 
 
 ![imagen1](http://i65.tinypic.com/svna5w.gif)
