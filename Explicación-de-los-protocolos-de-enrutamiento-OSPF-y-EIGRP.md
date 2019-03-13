@@ -31,7 +31,4 @@ La máquina de estados finitos DUAL contiene el proceso de decisión de todos lo
 
 Los módulos dependientes de protocolo son responsables de la capa de red, los requisitos del protocolo específico. Por ejemplo, el módulo IP-EIGRP es responsable del envío y de la recepción de paquetes EIGRP que son encapsulados en IP. El IP-EIGRP es responsable de analizar los paquetes EIGRP y la información DUALES de la nueva información recibida. IP-EIGRP solicita a DUAL efectuar decisiones de ruteo, cuyos resultados se almacenan en la tabla de IP Routing. IPEIGRP es responsable de redistribuir las rutas aprendidas en otros protocolos de IP Routing.
 
-
-![imagen1](http://i65.tinypic.com/svna5w.gif)
-
-[subir fotos](http://es.tinypic.com/?t=postupload)
+Introducción a EIGRP - Cisco. (2005). Recuperado de: https://www.cisco.com/c/es_mx/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13669-1.pdf
