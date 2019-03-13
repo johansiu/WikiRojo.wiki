@@ -9,3 +9,5 @@
 [4. Ejemplos de implementación](https://github.com/johansiu/WikiRojo/wiki/Ejemplos-de-implementaci%C3%B3n)
 
 [5. Posibles usos](https://github.com/johansiu/WikiRojo/wiki/Posibles-usos)
+
+[6. Packet Tracer](https://github.com/johansiu/WikiRojo/wiki/Packet-Tracer)
