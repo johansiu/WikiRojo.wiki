@@ -6,8 +6,8 @@
 
 > **Configuración protocolo EIGRP utilizando packet-tracer:**
 
-[![](http://img.youtube.com/vi/MY6wPJD_Y7E/0.jpg)](http://www.youtube.com/watch?v=MY6wPJD_Y7E "")
 
+<div align="center"><a href="http://www.youtube.com/watch?v=MY6wPJD_Y7E "><img src="http://img.youtube.com/vi/MY6wPJD_Y7E/0.jpg"></a>
 
 ***
 
