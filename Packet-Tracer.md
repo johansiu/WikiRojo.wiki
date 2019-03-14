@@ -1,9 +1,10 @@
+<div align="center">
+
 ### A continuación, se presentarán 2 videos donde se implementara mediante el software de packet-tracer los protocolos de enrutamiento. Primeramente, el protocolo EIGRP y posteriormente el protocolo OSPF. 
 
 
 ***
 
-<div align="center">
 
  **Configuración protocolo EIGRP utilizando packet-tracer:**
 
