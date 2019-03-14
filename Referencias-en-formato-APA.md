@@ -1,1 +1,7 @@
-1
+Para la elaboración de esta wiki se utilizo el siguiente material bibliográfico: 
+
+Rodríguez, M. (2011). Uso de la Wiki de Github. Recuperado de: https://www.adictosaltrabajo.com/2011/05/27/github-wiki/
+
+Dawson, C., & Straub, B. (2016). Building tools with GitHub (1st ed.).
+
+Caballero G., L. (2013). Agregando imágenes. Recuperado de: https://github.com/collective/collective.spanishdocumentation/blob/master/source/manuales/usando_plone3/agregando_contenido/agregando_imagenes.rst 
