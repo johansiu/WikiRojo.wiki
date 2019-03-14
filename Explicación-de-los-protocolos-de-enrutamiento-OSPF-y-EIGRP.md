@@ -8,7 +8,7 @@ Debido a lo anteriomente mencionado el OSPF mejora algunas de las deficiencias p
 
 * No hay limitación para el conteo de saltos
 * La utilización inteligente de VLSM es muy útil para la asignación de una dirección de IP
-* Utiliza IP Multicast para enviar actualizaciones de estado de link. Esto garantiza menosprocesamiento en los routers que no están escuchando los paquetes OSPF
+* Utiliza IP Multicast para enviar actualizaciones de estado de link. Esto garantiza menos procesamiento en los routers que no están escuchando los paquetes OSPF
 * Permite la autenticación de ruteo a través de distintos métodos de autenticación decontraseñas
 
 
