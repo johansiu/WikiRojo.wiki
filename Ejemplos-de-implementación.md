@@ -7,3 +7,5 @@ El protocolo OSPF utiliza el algoritmo Dijkstra te permite calcular la ruta más
 <a href="https://www.youtube.com/watch?v=LLx0QVMZVkk"><img src="http://img.youtube.com/vi/LLx0QVMZVkk/0.jpg"></a>
 
 ## Algoritmo de protocolo EIGRP:
+
+El protocolo EIGRP utiliza lo mejor de los algoritmos de vector de distancias y del estado de enlace
