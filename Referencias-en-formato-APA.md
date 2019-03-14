@@ -1,4 +1,4 @@
-Para la elaboración de esta wiki se utilizo el siguiente material bibliográfico: 
+Para la elaboración de esta wiki se utilizó el siguiente material bibliográfico: 
 
 Rodríguez, M. (2011). Uso de la Wiki de Github. Recuperado de: https://www.adictosaltrabajo.com/2011/05/27/github-wiki/
 
