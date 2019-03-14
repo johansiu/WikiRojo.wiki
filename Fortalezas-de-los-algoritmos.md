@@ -1,3 +1,5 @@
+<div align="justify">
+
 ### Fortalezas del protocolo EIGRP
 
 ***
