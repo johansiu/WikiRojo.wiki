@@ -1,3 +1,5 @@
+<div align="justify">
+
 ## OSPF (Open Shortest Path First):
 
 Es un protocolo de enrutamiento creado en 1988 como sucesor del protocolo RIP, debido a que este no trabajaba de manera correcta en sistemas grandes, tenia como límite 15 saltos además de no poder gestionar máscaras de subred de longitud variable, por estos y otros motivos el OSPF (abrir primero la trayectoria más corta) se convirtió en el protocolo estandar a inicios de los años 90. 
