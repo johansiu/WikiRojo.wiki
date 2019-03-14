@@ -1,6 +1,8 @@
 
 ![logo tec](http://i64.tinypic.com/2jcbgyb.png)
 
+<div align="center">
+
 ## Protocolos de Enrutamiento OSPF y EIGRP
 **Redes de Computadoras GR 50**
 
@@ -17,6 +19,8 @@ Johann Sequeira Siu
 Rogelio Gonzales Quirós 
 
 ***
+
+<div align="left">
 
 En esta Wiki se abarcarán los protocolos de enrutamiento OSPF y EIGRP, para esto se ha preparado una serie de contenidos los cuales se describen a continuación: 
 
