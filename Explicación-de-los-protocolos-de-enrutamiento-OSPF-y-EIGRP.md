@@ -4,7 +4,13 @@ Es un protocolo de enrutamiento creado en 1988 como sucesor del protocolo RIP, d
 
 El OSPF funciona mediante una  abstracción  del  conjunto  de  redes,  enrutadores  y líneas  en  un  grafo  dirigido  en  el  que  a  cada  arco  se  le  asigna  un  costo  (distancia, retardo, etc.) el cual es configurado por el operador de la red y es una indicación del gasto necesario para enviar un paquete a través de una determinada interfaz o enlace, de manera que se calcula la trayectoria más corta con base a los pesos de los arcos.
 
-Debido a lo anteriomente mencionado el OSPF mejora 
+Debido a lo anteriomente mencionado el OSPF mejora algunas de las deficiencias presentadas por el protocolo RIP, de las cuales se destacan las siguientes:
+
+* No hay limitación para el conteo de saltos
+* La utilización inteligente de VLSM es muy útil para la asignación de una dirección de IP
+* Utiliza IP Multicast para enviar actualizaciones de estado de link. Esto garantiza menosprocesamiento en los routers que no están escuchando los paquetes OSPF
+* Permite la autenticación de ruteo a través de distintos métodos de autenticación decontraseñas
+
 
 Romero, G. (2012). Enrutamiento óptimo en Redes IP. Caso Intradominio. Recuperado de: http://www.mriuc.bc.uc.edu.ve/bitstream/123456789/686/1/gromero.pdf
 
