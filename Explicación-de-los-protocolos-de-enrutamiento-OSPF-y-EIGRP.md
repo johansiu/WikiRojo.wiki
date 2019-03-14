@@ -10,6 +10,7 @@ Debido a lo anteriomente mencionado el OSPF mejora algunas de las deficiencias p
 * La utilización inteligente de VLSM es muy útil para la asignación de una dirección de IP
 * Utiliza IP Multicast para enviar actualizaciones de estado de link. Esto garantiza menos procesamiento en los routers que no están escuchando los paquetes OSPF
 * Permite la autenticación de ruteo a través de distintos métodos de autenticación decontraseñas
+
 OSPF es un protocolo de estado de link. Podemos pensar en un link como una interfaz en el router. El estado del link ofrece una descripción de esa interfaz y de su relación con los routers vecinos. Una descripción de la interfaz incluiría, por ejemplo, la dirección IP de la interfaz, la máscara, el tipo de red a la que se conecta, los routers conectados a esa red y así sucesivamente. La recolección de todos estos estados de link formaría una base de datos deestados de link.
 
 Romero, G. (2012). Enrutamiento óptimo en Redes IP. Caso Intradominio. Recuperado de: http://www.mriuc.bc.uc.edu.ve/bitstream/123456789/686/1/gromero.pdf
